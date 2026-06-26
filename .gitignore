@@ -1,0 +1,47 @@
+# Third-party cloned repos (not part of this project)
+PaddleOCR/
+Unlimited-OCR/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.env
+.venv
+venv/
+env/
+
+# PaddleOCR / model cache
+*.pdmodel
+*.pdiparams
+*.onnx
+inference/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+.npm/
+
+# Uploads (runtime directory)
+backend/uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
